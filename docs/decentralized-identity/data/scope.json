@@ -22,7 +22,7 @@
       "repository_override_count": 0
     }
   },
-  "generated_at": "2026-11-23T01:53:40.196791+00:00",
+  "generated_at": "2026-11-30T02:50:58.204806+00:00",
   "counts": {
     "discovered": 273,
     "included": 273,
@@ -4022,7 +4022,7 @@
       "repository": "decentralized-identity/did-attested-resources",
       "url": "https://github.com/decentralized-identity/did-attested-resources",
       "portfolio": "Unclassified",
-      "lifecycle": "active",
+      "lifecycle": "dormant",
       "admission": {
         "state": "included",
         "tier": "core",

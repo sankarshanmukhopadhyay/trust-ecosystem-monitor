@@ -22,7 +22,7 @@
       "repository_override_count": 0
     }
   },
-  "generated_at": "2026-11-23T01:53:25.770510+00:00",
+  "generated_at": "2026-11-30T02:50:46.146199+00:00",
   "counts": {
     "discovered": 121,
     "included": 121,
@@ -398,7 +398,7 @@
       "repository": "trustoverip/ctwg-main-glossary",
       "url": "https://github.com/trustoverip/ctwg-main-glossary",
       "portfolio": "CTWG",
-      "lifecycle": "active",
+      "lifecycle": "dormant",
       "admission": {
         "state": "included",
         "tier": "core",
