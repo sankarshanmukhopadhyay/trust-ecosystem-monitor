@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T02:44:55.408033+00:00",
-  "week": "2026-W50",
+  "generated_at": "2026-12-14T09:36:54.664630+00:00",
+  "week": "2026-W51",
   "pages": [
     "index.html",
     "findings.html",
@@ -12,12 +12,12 @@
   ],
   "counts": {
     "repositories": 122,
-    "events": 308,
-    "change_units": 171,
-    "findings": 77,
-    "open_findings": 77,
-    "lifecycle_changes": 1,
-    "cross_portfolio_seams": 30,
+    "events": 210,
+    "change_units": 145,
+    "findings": 48,
+    "open_findings": 48,
+    "lifecycle_changes": 0,
+    "cross_portfolio_seams": 24,
     "tooling_publication_observations": 2
   }
 }
